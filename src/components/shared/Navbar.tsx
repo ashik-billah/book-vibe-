@@ -3,6 +3,7 @@ import React from "react";
 import logo from "@/assets/book.ico";
 import Link from "next/link";
 //add
+//add
 const Navbar = () => {
   return (
     <nav className="bg-base-100 shadow-sm">
@@ -18,6 +19,7 @@ const Navbar = () => {
                 viewBox="0 0 24 24"
                 stroke="currentColor"
               >
+                {/* add */}
                 {" "}
                 <path
                   strokeLinecap="round"

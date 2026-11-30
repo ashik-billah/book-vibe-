@@ -2,7 +2,7 @@ import Image from "next/image";
 import React from "react";
 import logo from "@/assets/book.ico";
 import Link from "next/link";
-
+//add
 const Navbar = () => {
   return (
     <nav className="bg-base-100 shadow-sm">
